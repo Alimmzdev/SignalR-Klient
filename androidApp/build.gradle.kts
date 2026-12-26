@@ -15,7 +15,7 @@ android {
     packaging.resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"
 }
 
-kotlin.sourceSets.getByName("androidTest").kotlin.srcDir("../integration/runtime")
+android.sourceSets.getByName("androidTest").kotlin.directories.add("../integration/runtime")
 
 dependencies {
     implementation(project(":composeApp"))

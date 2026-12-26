@@ -14,6 +14,10 @@ and the 0.4.0 through 0.19.0 development snapshots.
 
 ### Changed
 
+- Updated the source build to Gradle 9.9.4, Kotlin 2.5.0 and Android Gradle Plugin 9.5.3. Android builds use SDK 37 and still support API 23+.
+- Updated Ktor to 3.6.3, coroutines to 1.11.0 and serialization to 1.13.0. The published RC1 still uses Ktor 3.3.1.
+- Moved the Android sample launcher to `:androidApp` and kept shared UI and the desktop entry point in `:composeApp`.
+
 - Replaced the Compose echo demo with a [two-way chat](composeApp/README.md) for Android and desktop. The sample server now serves chat at `/chat` and keeps the echo endpoint at `/hub`.
 
 ## [1.0.0-RC1] - 2026-12-19

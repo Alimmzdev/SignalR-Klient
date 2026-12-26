@@ -16,10 +16,11 @@ kotlin {
         commonMain.dependencies {
             implementation(project(":signalr-klient"))
             implementation(libs.material3)
+            implementation(libs.composeUi)
+            implementation(libs.foundation)
         }
-        val desktopMain by getting {
+        getByName("desktopMain") {
             dependencies {
-                implementation(compose.desktop.currentOs)
                 implementation(libs.ktor.cio)
                 implementation(libs.coroutines.swing)
             }

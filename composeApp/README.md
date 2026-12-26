@@ -19,6 +19,8 @@ Open two clients and keep the loopback URL. Enter different display names and se
 
 The sample keeps up to 100 messages in memory. It has no history replay, authentication or private rooms. Anyone connected to this local hub can see every message and choose any name. Keep it on loopback.
 
+Source builds use the dependency versions in [the Gradle catalog](../gradle/libs.versions.toml). The Android launcher lives in `:androidApp` and shares `:composeApp` with desktop.
+
 The `runtimeChecks` property includes the optional sample and Chrome test projects. The SDK has no Compose dependency.
 
 ## Runtime checks
