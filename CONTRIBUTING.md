@@ -1,6 +1,6 @@
 # Contributing to SignalR Klient
 
-Use JDK 21 and the checked-in Gradle wrapper. Install Android SDK 35 for Android builds and Xcode on macOS for iOS.
+Use JDK 21 and the checked-in Gradle wrapper. Install Android SDK 37 for Android builds and Xcode on macOS for iOS.
 
 Run `./gradlew :signalr-klient:jvmTest :signalr-klient:compileTestKotlinWasmJs :sample:installDist` before submitting a pull request. On Apple Silicon run `./gradlew :signalr-klient:iosSimulatorArm64Test` too.
 
@@ -8,7 +8,7 @@ Keep protocol logic in commonMain. The library uses Kotlin explicit API mode. De
 
 ## Public API checks
 
-The versioned files under `signalr-klient/api` describe the library's binary interface. On macOS with Xcode and Android SDK 35, run `./gradlew :signalr-klient:checkLegacyAbi` to check all targets. CI runs this check before merge. If the API change is intentional, run `./gradlew :signalr-klient:updateLegacyAbi` on the same setup, review the diff and commit the updated files with the API change. Explain any removed signatures in the pull request.
+The versioned files under `signalr-klient/api` describe the library's binary interface. On macOS with Xcode and Android SDK 37, run `./gradlew :signalr-klient:checkLegacyAbi` to check all targets. CI runs this check before merge. If the API change is intentional, run `./gradlew :signalr-klient:updateLegacyAbi` on the same setup, review the diff and commit the updated files with the API change. Explain any removed signatures in the pull request.
 
 ## Integration tests
 

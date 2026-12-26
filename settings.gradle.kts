@@ -15,5 +15,5 @@ rootProject.name = "signalr-klient-root"
 include(":signalr-klient", ":sample")
 
 if (providers.gradleProperty("runtimeChecks").isPresent) {
-    include(":composeApp", ":browser-test")
+    include(":composeApp", ":androidApp", ":browser-test")
 }

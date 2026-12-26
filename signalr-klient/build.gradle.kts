@@ -1,8 +1,8 @@
 plugins {
-    id("org.jetbrains.dokka") version "2.1.0"
+    alias(libs.plugins.dokka)
     kotlin("multiplatform")
     id("com.android.kotlin.multiplatform.library")
-    id("com.vanniktech.maven.publish") version "0.34.0"
+    alias(libs.plugins.publish)
 }
 
 kotlin {
@@ -10,28 +10,27 @@ kotlin {
     @OptIn(org.jetbrains.kotlin.gradle.dsl.abi.ExperimentalAbiValidation::class)
     abiValidation { enabled.set(true) }
     jvm()
-    androidLibrary {
+    android {
         namespace = "dev.alimmz.signalr.klient"
-        compileSdk = 35
+        compileSdk = 37
         minSdk = 23
     }
     iosArm64()
     iosSimulatorArm64()
     iosX64()
-    @OptIn(org.jetbrains.kotlin.gradle.ExperimentalWasmDsl::class)
     wasmJs { browser() }
 
     sourceSets {
         commonMain.dependencies {
-            api("io.ktor:ktor-client-core:3.3.1")
-            api("io.ktor:ktor-client-websockets:3.3.1")
-            api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
-            api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+            api(libs.ktor.core)
+            api(libs.ktor.websockets)
+            api(libs.coroutines.core)
+            api(libs.serialization.json)
         }
-        jvmTest.dependencies { implementation("io.ktor:ktor-client-cio:3.3.1") }
+        jvmTest.dependencies { implementation(libs.ktor.cio) }
         commonTest.dependencies {
             implementation(kotlin("test"))
-            implementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2")
+            implementation(libs.coroutines.test)
         }
     }
 }
