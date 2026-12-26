@@ -7,7 +7,7 @@ android {
     namespace = "dev.alimmz.demo"
     compileSdk { version = release(37) { minorApiLevel = 1 } }
     defaultConfig {
-        minSdk = 23
+        minSdk = 24
         targetSdk = 35
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

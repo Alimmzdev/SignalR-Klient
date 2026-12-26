@@ -9,7 +9,7 @@ kotlin {
     android {
         namespace = "dev.alimmz.demo.shared"
         compileSdk { version = release(37) { minorApiLevel = 1 } }
-        minSdk = 23
+        minSdk = 24
     }
     jvm("desktop")
     sourceSets {
