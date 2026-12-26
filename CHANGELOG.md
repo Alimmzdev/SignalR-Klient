@@ -14,7 +14,7 @@ and the 0.4.0 through 0.19.0 development snapshots.
 
 ### Changed
 
-- Updated the source build to Gradle 9.9.4, Kotlin 2.5.0 and Android Gradle Plugin 9.5.3. Android builds use SDK 37 and still support API 23+.
+- Updated the source build to Gradle 9.9.4, Kotlin 2.5.0 and Android Gradle Plugin 9.5.3. The library compiles with Android SDK 37 and the Compose sample uses SDK 37.1. Both still support API 23+.
 - Updated Ktor to 3.6.3, coroutines to 1.11.0 and serialization to 1.13.0. The published RC1 still uses Ktor 3.3.1.
 - Moved the Android sample launcher to `:androidApp` and kept shared UI and the desktop entry point in `:composeApp`.
 

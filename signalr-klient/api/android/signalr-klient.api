@@ -21,7 +21,6 @@ public final class dev/alimmz/signalr/klient/CompletionException : java/lang/Exc
 }
 
 public class dev/alimmz/signalr/klient/ConnectionException : java/lang/Exception {
-	public fun <init> ()V
 }
 
 public final class dev/alimmz/signalr/klient/ConnectionStage : java/lang/Enum {
@@ -117,7 +116,6 @@ public final class dev/alimmz/signalr/klient/HubConnection {
 
 public final class dev/alimmz/signalr/klient/HubConnectionBuilder {
 	public static final field Companion Ldev/alimmz/signalr/klient/HubConnectionBuilder$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun build ()Ldev/alimmz/signalr/klient/HubConnection;
 	public final fun onClosed (Lkotlin/jvm/functions/Function3;)Ldev/alimmz/signalr/klient/HubConnectionBuilder;
 	public final fun onReconnected (Lkotlin/jvm/functions/Function2;)Ldev/alimmz/signalr/klient/HubConnectionBuilder;

@@ -10,7 +10,7 @@ From the repository root, start the .NET 8 test hub.
 dotnet run --project integration/Interop.csproj --urls http://127.0.0.1:39518
 ```
 
-Use JDK 21 and Android SDK 37. In a second terminal run one of the following commands with the Gradle wrapper. On Windows use `gradlew.bat`.
+Use JDK 21 and Android SDK 37.1. In a second terminal run one of the following commands with the Gradle wrapper. On Windows use `gradlew.bat`.
 
 - Desktop · `./gradlew -PruntimeChecks :composeApp:run`
 - Android · Start an API 34 emulator, run `adb reverse tcp:39518 tcp:39518` and `./gradlew -PruntimeChecks :androidApp:installDebug`, then open **SignalR Klient**.

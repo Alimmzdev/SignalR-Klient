@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "dev.alimmz.demo"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 1 } }
     defaultConfig {
         minSdk = 23
         targetSdk = 35
