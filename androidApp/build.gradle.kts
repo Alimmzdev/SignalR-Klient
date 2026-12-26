@@ -11,10 +11,11 @@ android {
         targetSdk = 35
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-    sourceSets.getByName("androidTest").java.srcDir("../integration/runtime")
     buildFeatures { compose = true }
     packaging.resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"
 }
+
+kotlin.sourceSets.getByName("androidTest").kotlin.srcDir("../integration/runtime")
 
 dependencies {
     implementation(project(":composeApp"))

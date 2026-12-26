@@ -8,7 +8,7 @@ plugins {
 kotlin {
     explicitApi()
     @OptIn(org.jetbrains.kotlin.gradle.dsl.abi.ExperimentalAbiValidation::class)
-    abiValidation { enabled.set(true) }
+    abiValidation()
     jvm()
     android {
         namespace = "dev.alimmz.signalr.klient"
