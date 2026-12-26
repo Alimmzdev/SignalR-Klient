@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://central.sonatype.com/artifact/dev.alimmz/signalr-klient/1.0.0-RC1"><img alt="Maven Central 1.0.0-RC1" src="https://img.shields.io/badge/Maven_Central-1.0.0--RC1-6755cc"></a>
+  <a href="https://klibs.io/project/Alimmzdev/SignalR-Klient"><img alt="SignalR Klient on Klibs.io" src="https://img.shields.io/badge/Klibs.io-Indexed-7F52FF"></a>
   <a href="https://github.com/Alimmzdev/SignalR-Klient/actions/workflows/ci.yml"><img alt="CI on main" src="https://github.com/Alimmzdev/SignalR-Klient/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <a href="https://github.com/Alimmzdev/SignalR-Klient/actions/workflows/runtime.yml"><img alt="Runtime tests on main" src="https://github.com/Alimmzdev/SignalR-Klient/actions/workflows/runtime.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="Apache License 2.0" src="https://img.shields.io/badge/license-Apache_2.0-087f78"></a>
