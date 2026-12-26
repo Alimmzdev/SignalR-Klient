@@ -7,6 +7,7 @@ plugins {
 
 kotlin {
     android {
+        compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) }
         namespace = "dev.alimmz.demo.shared"
         compileSdk { version = release(37) { minorApiLevel = 1 } }
         minSdk = 24

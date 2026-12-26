@@ -11,6 +11,7 @@ kotlin {
     abiValidation()
     jvm()
     android {
+        compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) }
         namespace = "dev.alimmz.signalr.klient"
         compileSdk = 37
         minSdk = 23
