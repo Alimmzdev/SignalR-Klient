@@ -18,4 +18,4 @@ For each version, update the table in the root README and add a section to [Vers
 
 ## API reference
 
-Run `./gradlew :signalr-klient:dokkaGeneratePublicationHtml` with JDK 21 and Android SDK 35. Open `signalr-klient/build/dokka/html/index.html` to inspect the generated API. Keep KDoc next to the public declarations in commonMain. The Documentation workflow copies the generated HTML into `/api/` after VitePress builds and publishes both sites together from main.
+Run `./gradlew :signalr-klient:dokkaGeneratePublicationHtml` with JDK 21 and Android SDK 37. Open `signalr-klient/build/dokka/html/index.html` to inspect the generated API. Keep KDoc next to the public declarations in commonMain. The Documentation workflow copies the generated HTML into `/api/` after VitePress builds and publishes both sites together from main.

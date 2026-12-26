@@ -1,8 +1,9 @@
 plugins {
-    kotlin("multiplatform") version "2.2.21" apply false
-    kotlin("jvm") version "2.2.21" apply false
-    kotlin("plugin.serialization") version "2.2.21" apply false
-    id("com.android.kotlin.multiplatform.library") version "8.11.2" apply false
+    alias(libs.plugins.kmp) apply false
+    alias(libs.plugins.compiler) apply false
+    alias(libs.plugins.jvm) apply false
+    alias(libs.plugins.serialization) apply false
+    alias(libs.plugins.android.kmp) apply false
 }
 
 allprojects {

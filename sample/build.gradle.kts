@@ -5,6 +5,6 @@ plugins {
 }
 dependencies {
     implementation(project(":signalr-klient"))
-    implementation("io.ktor:ktor-client-cio:3.3.1")
+    implementation(libs.ktor.cio)
 }
 application { mainClass.set("MainKt") }

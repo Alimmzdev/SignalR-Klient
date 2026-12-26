@@ -76,7 +76,7 @@ Use these types directly for typed events, client results and stream items too. 
 
 ## Run the integration test
 
-With .NET 8, JDK 21 and Android SDK 35 installed, run the following from the repository root.
+With .NET 8, JDK 21 and Android SDK 37 installed, run the following from the repository root.
 
 ```sh
 dotnet run --project integration/Interop.csproj --urls http://127.0.0.1:39511

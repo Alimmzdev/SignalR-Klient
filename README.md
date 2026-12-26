@@ -160,7 +160,7 @@ Read the [contribution guide](CONTRIBUTING.md) for build requirements, API compa
 | Target | Build check |
 | --- | --- |
 | JVM | `./gradlew :signalr-klient:jvmTest :sample:installDist` |
-| Android API 23+ | `./gradlew :signalr-klient:compileAndroidMain` with SDK 35 |
+| Android API 23+ | `./gradlew :signalr-klient:compileAndroidMain` with SDK 37 |
 | iOS arm64, simulator arm64 and x64 | `./gradlew :signalr-klient:compileKotlinIosArm64 :signalr-klient:iosSimulatorArm64Test` on Apple Silicon |
 | WasmJS browser | `./gradlew :signalr-klient:compileTestKotlinWasmJs` |
 
